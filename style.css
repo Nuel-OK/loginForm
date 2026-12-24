@@ -1,0 +1,268 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f6fa;
+}
+
+.signup-container {
+    display: flex;
+    min-height: 100vh;
+}
+
+.welcome-section {
+    width: 50%;
+    background: linear-gradient(135deg, #302b63, #7bd4f0);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px;
+}
+
+.welcome-content {
+    text-align: center;
+    max-width: 450px;
+}
+
+.welcome-content h1 {
+    font-size: 38px;
+    margin-bottom: 20px;
+}
+
+.welcome-content p {
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+.image-container img {
+    width: 100%;
+    max-height: 350px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.form-section {
+    width: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px;
+}
+
+.form-wrapper {
+    width: 100%;
+    max-width: 400px;
+}
+
+.form-wrapper h2 {
+    color: #646df1;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    color: #777;
+    margin-bottom: 25px;
+}
+
+.input-group {
+    margin-bottom: 20px;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+.input-group input:focus {
+    outline: 2px solid #6da7ff;
+}
+
+.password-container {
+    position: relative;
+}
+
+.password-container input {
+    padding-right: 65px;
+}
+
+.toggle-password {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    border: none;
+    background: none;
+    color: #654ea3;
+    cursor: pointer;
+}
+
+.strength-meter {
+    height: 5px;
+    background: #ddd;
+    margin-top: 10px;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+#strengthBar {
+    height: 100%;
+    width: 0;
+    background: red;
+}
+
+#strengthText {
+    display: block;
+    margin-top: 5px;
+    color: #777;
+    font-size: 12px;
+}
+
+#message {
+    margin-bottom: 15px;
+    font-size: 14px;
+    min-height: 18px;
+}
+
+.error {
+    color: red;
+}
+
+.success {
+    color: green;
+}
+
+.signup-btn {
+    width: 100%;
+    padding: 15px;
+    background: linear-gradient(135deg, #67a5eb, #44425e);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease,
+                background 0.3s ease;
+}
+
+.signup-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(3, 61, 109, 0.4);
+}
+
+.signup-btn:hover .btn-arrow {
+    transform: translateX(5px);
+}
+
+.btn-arrow {
+    transition: transform 0.3s ease;
+}
+
+.signup-btn:active {
+    transform: scale(0.97);
+}
+
+.signup-btn:disabled {
+    cursor: not-allowed;
+    opacity: 0.8;
+}
+
+.signup-btn.loading {
+    background: #7866b5;
+}
+
+.signup-btn.success-btn {
+    background: #28a745;
+}
+
+.signup-btn:focus-visible {
+    outline: 3px solid #a99ce0;
+    outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .signup-btn,
+    .btn-arrow {
+        transition: none;
+    }
+}
+
+.home-page {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #264957;
+    padding: 20px;
+}
+
+.home-card {
+    background: white;
+    padding: 40px;
+    border-radius: 12px;
+    text-align: center;
+    max-width: 500px;
+}
+
+.home-card h1 {
+    margin-bottom: 20px;
+    color: #302b63;
+}
+
+.home-card p {
+    margin-bottom: 20px;
+    line-height: 1.6;
+}
+
+.home-btn {
+    display: inline-block;
+    padding: 12px 20px;
+    background: #5693da;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+}
+
+@media (max-width: 768px) {
+    .signup-container {
+        flex-direction: column;
+    }
+
+    .welcome-section,
+    .form-section {
+        width: 100%;
+    }
+
+    .welcome-section {
+        padding: 40px 20px;
+    }
+
+    .welcome-content h1 {
+        font-size: 28px;
+    }
+
+    .form-section {
+        padding: 40px 20px;
+    }
+}
